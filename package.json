@@ -10,13 +10,13 @@
     "format": "biome format --write"
   },
   "dependencies": {
-    "next": "^16.4.3",
+    "next": "^16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.3",
-    "@markdoc/markdoc": "^0.5.10",
+    "@biomejs/biome": "2.6.9",
+    "@markdoc/markdoc": "^0.5.14",
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
