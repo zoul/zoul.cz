@@ -457,8 +457,8 @@ Now
 ## 21. Myšlenka a skutek
 
 Šla Maria do kláštera\
-šla Maria do kláštera
-Tam synáčka porodila
+šla Maria do kláštera\
+Tam synáčka porodila.
 
 Porodila i povila\
 Porodila i povila,\
