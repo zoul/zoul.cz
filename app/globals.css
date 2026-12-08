@@ -74,6 +74,18 @@ hr {
   padding-left: 0;
 }
 
+/* On wide displays, float the table of contents to the left, fixed in place */
+@media (min-width: 1000px) {
+  .table-of-contents {
+    position: fixed;
+    top: 60px;
+    left: max(calc(50% - 32.5ch - 300px), 20px);
+    width: 300px;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+  }
+}
+
 .breadcrumbs {
   opacity: 0.5;
   filter: grayscale();
