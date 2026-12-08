@@ -389,72 +389,7 @@ Kristus se narodil z Matičky přečisté.
 Pastýři vstávejte pospěšte k Betlému,\
 zprávu tu povězte po cestě každému.
 
-## 19. White Xmas
-
-I’m dreaming of a white Christmas\
-Just like the ones I used to know\
-Where the treetops glisten\
-And children listen\
-To hear sleigh bells in the snow.
-
-I’m dreaming of a white Christmas\
-With every Christmas card i write\
-May your days be merry and bright\
-And may all your Christmases be white.
-
-## 20. Happy Xmas, war is over!
-
-So, this is Christmas\
-And what have you done?\
-Another year over\
-And a new one just begun
-
-And so this is Christmas\
-I hope you have fun\
-The near and the dear one\
-The old and the young
-
-A very merry Christmas\
-And a happy New Year\
-Lets hope it’s a good one\
-Without any fear
-
-And so this is Christmas\
-For weak and for strong\
-For rich and the poor ones\
-The road is so long
-
-And so happy Christmas\
-For black and for white\
-For yellow and red ones\
-Let’s stop all the fight
-
-A very merry Christmas\
-And a happy New Year\
-Let’s hope it’s a good one\
-Without any fear
-
-And so this is Christmas\
-And what have we done\
-Another year over\
-And a new one just begun
-
-And so happy Christmas\
-We hope you have fun\
-The near and the dear one\
-The old and the young
-
-A very merry Christmas\
-And a happy New Year\
-Let’s hope it’s a good one\
-Without any fear
-
-War is over\
-If you want it\
-War is over\
-Now
-
-## 21. Myšlenka a skutek
+## 19. Myšlenka a skutek
 
 Šla Maria do kláštera\
 šla Maria do kláštera\
@@ -475,3 +410,143 @@ Pod své křídla si ho dali
 Letěli s ním po nebesa\
 Letěli s ním po nebesa\
 Nebesa se otevřely.
+
+## 20. Vánoční
+
+Tomu, kdo pro žal hlavu věší,\
+na nebi hvězda září,\
+zahání tmu a smutné těší,\
+osuší slzy z tváří.
+
+Sníh na dlani tě bude hřát\
+a mráz – ten nespálí tě,\
+vlk s beránkem si bude hrát\
+a králem bude dítě.
+
+([Miloš Rejchrt](https://www.evangelickyzpevnik.cz/pisen/2716/vanocni))
+
+## 21. Jak jsi krásné neviňátko
+
+Jak jsi krásné neviňátko\
+vprostřed bídy nebožátko.\
+Před tebou padáme,\
+dary své skládáme.
+
+Já ti nesu dvě kožičky,\
+by zahřály tvé nožičky,\
+já zas trochu mlíčka,\
+by kvetla tvá líčka.
+
+Já ti nesu veselého\
+beránka ze stáda svého,\
+s ním si můžeš hráti,\
+libě žertovati.
+
+A co my ti nuzní dáme,\
+darovat ti co nemáme,\
+my ti zadudáme,\
+písně zazpíváme.
+
+Pastuškové mu dudajú,\
+zvuky dud se rozléhajú\
+slavně dudy dujú,\
+všeci prozpěvujú.
+
+## 22. Z jedné strany chvojka
+
+Z jedné strany chvojka,\
+z druhé borověnka,\
+pásli ovce pastuškové,\
+jedli kaši z hrnka.
+
+Přiletěl k nim anděl,\
+aby jim pověděl,\
+že se Kristus Pán narodil,\
+aby každý věděl.
+
+## 23. Stojí vrba košatá
+
+Stojí vrba košatá,\
+hej, hej, koleda,\
+na ní koza rohatá,\
+hej, hej, koleda.
+
+Přišel za ní kmotr vlk,\
+hej, hej, koleda,\
+natahoval na ni krk,\
+hej, hej, koleda.
+
+Paní kmotra pojď dolů,\
+hej, hej, koleda,\
+a já dolů nepůjdu,\
+hej, hej, koleda.
+
+Ty máš velký zubiska,\
+hej, hej, koleda,\
+natáh’ bys mi kůžiska,\
+hej, hej, koleda.
+
+([YouTube](https://www.youtube.com/watch?v=nVOGNig9dh0))
+
+## 24. Dej Bůh štěstí
+
+Dej Bůh štěstí tomu domu,\
+my zpíváme, víme komu,\
+malému děťátku, Kristu Jezulátku,\
+dnes v Betlémě narozenému.
+
+On rozdává štědrovníčky,\
+jabka, hrušky a trojníčky,\
+za naše zpívání, za koledování,\
+dejž vám Pán Bůh své požehnání.
+
+## 25. Koleda, koleda Štěpáne
+
+Koleda, koleda, Štěpáne!\
+co to neseš ve džbáně?\
+Nesu, nesu koledu,\
+upad jsem s ní na ledu,\
+psi se na mě sběhli,\
+koledu mi snědli;\
+co mám smutný dělati?\
+musím jinou žebrati.\
+Koledu mi dejte,\
+jen se mi nesmějte!\
+Koledu mi dali,\
+přece se mi smáli.
+
+## 26. Veselé vánoční hody
+
+Veselé vánoční hody,\
+zpívejte dítky koledy,\
+o tom, co se vskutku stalo,\
+že se lidem narodilo\
+děťátko.
+
+Potmě leží, nemá svíčičky,\
+na nebi mu svítí hvězdičky.\
+Ty, jenž všechen oděv dáváš,\
+samo’s nahé a nic nemáš,\
+děťátko.
+
+Přišli chudí pastuškové,\
+zpívají jsou chvály nové:\
+Vítej nám, andělský Králi,\
+Tebe jsme zdávna žádali –\
+děťátko.
+
+## 27. Slyšeli jsme v Betlémě
+
+Slyšeli jsme v Betlémě,\
+že tam leží na seně\
+to překrásné pacholátko,\
+roztomilé Jezulátko,\
+Josef s matkou je hlídá,\
+Josef s matkou je hlídá.
+
+Přišli jsou tam pastýři,\
+chtěli hráti na dudy,\
+neměli naštemováno,\
+dohromady sformováno,\
+každej hrál tou svou notou,\
+k tomu si dupal botou.
