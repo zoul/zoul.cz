@@ -1,4 +1,5 @@
 ---
+
 title: Koledomat
 image: https://i.ohlasy.info/i/7d40d245.jpg
 description: Vánoční roadshow se zpěvy a harmoniem
@@ -413,10 +414,10 @@ Nebesa se otevřely.
 
 ## 20. Vánoční
 
-Tomu, kdo pro žal hlavu věší,\
-na nebi hvězda září,\
-zahání tmu a smutné těší,\
-osuší slzy z tváří.
+[C]Tomu, kdo [A7]pro žal hlavu [Dm]věší,[D7]\
+[G]na nebi hvězda [Cmaj]září,\
+[Fmaj]zahání tmu a smutné [Dm]těší,[D7]\
+[G]osuší slzy z [Cmaj]tváří.
 
 Sníh na dlani tě bude hřát\
 a mráz – ten nespálí tě,\

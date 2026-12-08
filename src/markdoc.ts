@@ -1,4 +1,4 @@
-import {
+import Markdoc, {
   type Config,
   type Node,
   type RenderableTreeNode,
@@ -25,6 +25,15 @@ const heading: Schema = {
 const table_of_contents: Schema = {
   render: "TableOfContents",
   selfClosing: true,
+};
+
+/** Inline chord marking: `[Cmaj]` in body text becomes `<span class="chord">Cmaj</span>` */
+const chord: Schema = {
+  inline: true,
+  children: ["text"],
+  transform(node: Node, config: Config) {
+    return new Tag("span", { class: "chord" }, node.transformChildren(config));
+  },
 };
 
 function generateID(
@@ -76,6 +85,16 @@ export function collectHeadings(
   return sections;
 }
 
+export function parseMarkdownWithChords(source: string): Node {
+  // TBD: Should we make this more specific?
+  const chordPattern = /\[([^\]]+)\](?!\()/g;
+  const withChords = source.replace(
+    chordPattern,
+    (_match, name: string) => `{% chord %}${name}{% /chord %}`,
+  );
+  return Markdoc.parse(withChords);
+}
+
 export const markdownConfig: Config = {
   nodes: {
     heading,
@@ -91,6 +110,7 @@ export const markdownConfig: Config = {
     },
   },
   tags: {
+    chord,
     table_of_contents,
   },
 };

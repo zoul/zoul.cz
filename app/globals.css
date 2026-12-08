@@ -90,3 +90,7 @@ hr {
   opacity: 0.5;
   filter: grayscale();
 }
+
+.chord {
+  display: none;
+}

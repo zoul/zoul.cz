@@ -12,6 +12,7 @@ import {
   collectHeadings,
   type HeadingMarker,
   markdownConfig,
+  parseMarkdownWithChords,
 } from "@/src/markdoc";
 import { getFilesRecursively } from "@/src/utils";
 
@@ -30,7 +31,8 @@ export default async function PostPage({ params }: Props) {
     notFound();
   }
   const source = await slurp(path);
-  const ast = Markdoc.parse(source);
+  // TBD: Should we make chords opt-in?
+  const ast = parseMarkdownWithChords(source);
   const content = Markdoc.transform(ast, markdownConfig);
   const headings = collectHeadings(content);
   const renderedContent = Markdoc.renderers.react(content, React, {
