@@ -11,10 +11,10 @@ description: Vánoční roadshow se zpěvy a harmoniem
 
 ## 1. Byla cesta
 
-Byla cesta, byla ušlapaná,\
+[C]Byla cesta, [Des/fmi]byla ušla[C]paná,\
 byla cesta, byla ušlapaná,\
-kdo ju šlapal, kdo ju šlapal?\
-Matka Krista Pána.\
+[C]kdo ju [Des]šlapal, [C]kdo ju [Des]šlapal?\
+[bmi]Matka Krista [C]Pána.\
 Kdo ju šlapal, kdo ju šlapal?\
 Matka Krista Pána.
 
