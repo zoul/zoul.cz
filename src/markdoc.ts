@@ -27,12 +27,17 @@ const table_of_contents: Schema = {
   selfClosing: true,
 };
 
-/** Inline chord marking: `[Cmaj]` in body text becomes `<span class="chord">Cmaj</span>` */
+/**
+ * Inline chord marking: `[Cmaj]` in body text becomes an empty
+ * `<span class="chord" data-chord="Cmaj"></span>`.
+ */
 const chord: Schema = {
   inline: true,
   children: ["text"],
   transform(node: Node, config: Config) {
-    return new Tag("span", { class: "chord" }, node.transformChildren(config));
+    const children = node.transformChildren(config);
+    const name = children.join("");
+    return new Tag("span", { class: "chord", "data-chord": name });
   },
 };
 
