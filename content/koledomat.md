@@ -11,10 +11,10 @@ songbookmode: true
 
 ## 1. Byla cesta
 
-[C]Byla cesta, [Des/fmi]byla ušla[C]paná,\
+[C]Byla cesta, [D♭/fm]byla ušla[C]paná,\
 byla cesta, byla ušlapaná,\
-[C]kdo ju [Des]šlapal, [C]kdo ju [Des]šlapal?\
-[bmi]Matka Krista [C]Pána.\
+[C]kdo ju [D♭]šlapal, [C]kdo ju [D♭]šlapal?\
+[bm]Matka Krista [C]Pána.\
 Kdo ju šlapal, kdo ju šlapal?\
 Matka Krista Pána.
 
@@ -33,14 +33,14 @@ povídajú, povídajú,\
 ## 2. Čas radosti veselosti
 
 [D]Čas ra[A]dosti [G]vese[D]losti\
-[emi]světu na[A]stal [D]nyní
+[em]světu na[A]stal [D]nyní
 
 [D]neb bůh [A]věčný [G]neko[D]nečný\
-[emi]narodil [A]se [D]z panny.
+[em]narodil [A]se [D]z panny.
 
 [D]V městečku [A]Betlé[D]mě\
-[F♯mi]v jesličkách [emi]na slá[hmi]mě,\
-[D]leží [A]malé [G]pacho[D]látko [emi]na [A]zi[D]mě.
+[F♯m]v jesličkách [em]na slá[hm]mě,\
+[D]leží [A]malé [G]pacho[D]látko [em]na [A]zi[D]mě.
 
 Co jsme všichni lidé hříšní\
 radostně čekali\
@@ -52,10 +52,10 @@ pacholátku nemluvnátku zpívejme.
 
 ## 3. Den přeslavný
 
-[dmi]Den přeslav[A]ný jest [dmi]k nám [C]při[F]šel,\
-[dmi]v němž má [A]býti kaž[dmi]dý [C]ve[F]sel.\
-Ra[F]dujme [C]se, ve[dmi]selme [A]se,\
-[dmi]v tomto [gmi]novém [A]ro[dmi]ce.
+[dm]Den přeslav[A]ný jest [dm]k nám [C]při[F]šel,\
+[dm]v němž má [A]býti kaž[dm]dý [C]ve[F]sel.\
+Ra[F]dujme [C]se, ve[dm]selme [A]se,\
+[dm]v tomto [gm]novém [A]ro[dm]ce.
 
 Abysme k Vám za rok přišli,\
 A Vás ve zdraví zas našli.\
@@ -70,9 +70,9 @@ v tomto novém roce.
 ## 4. Chtíc aby spal
 
 [A]Chtíc, aby [D]spal, tak [A]zpíva[D]la [G]sy[D]náč[A]ko[D]vi\
-[A]Matka, jež [hmi]pono[A]cova[D]la, [G]mi[D]láč[A]ko[D]vi:\
-[D]Nynej, [A]roz[D]koš[A]né [hmi]děťát[A]ko, [G]Synu [A]Boží!\
-[D]Nynej, [A]ny[D]nej, [A]ne[D]mluv[G]ňát[A]ko, [emi]světa [A]zbo[D]ží!
+[A]Matka, jež [hm]pono[A]cova[D]la, [G]mi[D]láč[A]ko[D]vi:\
+[D]Nynej, [A]roz[D]koš[A]né [hm]děťát[A]ko, [G]Synu [A]Boží!\
+[D]Nynej, [A]ny[D]nej, [A]ne[D]mluv[G]ňát[A]ko, [em]světa [A]zbo[D]ží!
 
 Ó fialo, ó lilium, ó růže má!\
 Nynej, vonné konvalium, zahrádko má!\
@@ -86,10 +86,10 @@ se mnou k Bohu přiklekněte, národové!
 
 ## 5. Já bych rád k betlému
 
-[C]Já bych [ami]rád k [dmi]Betlé[G]mu,\
-[C]k Ježíš[ami]ku [hmi]malé[G]mu.\
-[C]Mám doma [dmi]křepelič[G]ku\
-[C]a pěknou [dmi]žežulič[G]ku,\
+[C]Já bych [am]rád k [dm]Betlé[G]mu,\
+[C]k Ježíš[am]ku [hm]malé[G]mu.\
+[C]Mám doma [dm]křepelič[G]ku\
+[C]a pěknou [dm]žežulič[G]ku,\
 [C]ty mu [G]odve[C]du.
 
 Bude žežulička,\
@@ -102,10 +102,10 @@ Zdráv buď (již) Ježíšku!
 
 ## 6. Já malý přicházím
 
-Já malý přicházím koledovat,\
-co umím o Kristu prozpěvovat,\
-že se narodil v Betlémě v chlívě,\
-chci zvěstovat.
+[D]Já malý [hm]přicházím [em]kole[A]do[D]vat,\
+[D]co umím [hm]o Kristu [em]prozpě[A]vo[D]vat,\
+[D]že se na[A]rodil [D]v Betlémě [A]v chlívě,\
+[A]chci zvěsto[D]vat.
 
 Chudý je, nahý je, trpí zimu;\
 kdybych měl, co bych chtěl, dal bych jemu,\
@@ -124,10 +124,10 @@ jen počkejte!
 
 ## 7. Kristus pán se narodil
 
-Kristus pán se narodil,\
-Kristus pán se narodil,\
-po koledičce chodil,\
-po koledičce chodil.
+[C]Kris[G]tus [C]pán [dm]se [em]naro[C]dil,\
+[C]Kris[G]tus [C]pán [em]se [dm]na[G]ro[C]dil,\
+[C]po ko[dm]ledi[em]čce cho[F]dil,\
+[G]po [C]ko[G]ledičce cho[C]dil.
 
 Chodil po ní celý den,\
 chodil po ní celú noc,\
@@ -141,10 +141,10 @@ budem zpívať o Bohu.
 
 ## 8. Narodil se Kristus pán
 
-Narodil se Kristus Pán, veselme se,\
-z růže kvítek vykvet nám, radujme se.\
-Z života čistého, z rodu královského,\
-nám, nám narodil se.
+[C]Narodil [D]se [G]Kris[C]tus [G]Pán, [D]veselme [G]se,\
+[G]z růže kvítek [C]vykvet [G]nám, [C]ra[F]duj[G]me [C]se.\
+[C]Z života čis[G]té[C]ho, z rodu královs[G]ké[am]ho,\
+[F]nám, [dm]nám [G]narodil [C]se.
 
 Jenž prorokován jest, veselme se,\
 ten na svět poslán jest, radujme se.\
@@ -165,11 +165,11 @@ nám, nám narodil se.
 
 ## 9. Nesem vám noviny
 
-Nesem vám noviny, poslouchejte,\
-z betlémské krajiny, pozor dejte.\
-Slyšte je pilně a neomylně,\
-slyšte je pilně a neomylně,\
-rozjímejte.
+[C]Nesem [F]vám [C]novi[F]ny, [C]poslou[G]chej[C]te,\
+[C]z betléms[F]ké [C]kraji[F]ny, [G]pozor dej[C]te.\
+[C]Slyšte je pilně a neomyl[G]ně,\
+[C]slyšte je pilně a neomyl[G]ně,\
+[C]rozjí[G]mej[C]te.
 
 Syna porodila čistá panna,\
 v jesličky vložila Krista pána,\
@@ -186,17 +186,17 @@ dary nesli.
 Andělé v oblacích prozpěvují,\
 narození Páně ohlašují,\
 že jest narozen, v jeslích položen,\
-že jest narozen, v jeslích položen — oznamují.
+že jest narozen, v jeslích položen – oznamují.
 
 ## 10. Půjdem spolu do Betléma
 
-Půjdem spolu do Betléma,\
-dujdaj, dujdaj, dujdaj dá!
+[D]Půjdem spolu do Betléma,\
+dujdaj, dujdaj, dujdaj [A]dá!
 
-Ježíšku, panáčku!\
-Já tě budu kolíbati,\
-Ježíšku, panáčku!
-Já tě budu kolíbat!
+[em]Ježíš[A]ku, [D]panáč[hm]ku!\
+[em]Já tě [A]budu [D]kolíbati,\
+[em]Ježíš[A]ku, [D]panáč[hm]ku!
+[em]Já tě [A]budu [D]kolíbat!
 
 Začni Kubo na ty dudy\
 dudaj, dudaj, dudaj, dá!
