@@ -91,6 +91,31 @@ hr {
   filter: grayscale();
 }
 
+/** Koledomat */
+
+.chord {
+  position: relative;
+  display: inline-block;
+  width: 0;
+  height: 2.6em;
+  vertical-align: bottom;
+  color: var(--color-cherry);
+  font-family: var(--iosevka);
+}
+
+.chord::before {
+  content: attr(data-chord);
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+  font-size: small;
+}
+
+[data-chords="hidden"] .chord {
+  display: none;
+}
+
 .chord-toggle {
   position: fixed;
   right: calc(20px + env(safe-area-inset-right, 0px));
@@ -118,27 +143,4 @@ hr {
   box-shadow:
     0 1px 2px rgb(0 0 0 / 20%),
     inset 0 1px 3px rgb(0 0 0 / 20%);
-}
-
-.chord {
-  position: relative;
-  display: inline-block;
-  width: 0;
-  height: 2.6em;
-  vertical-align: bottom;
-  color: var(--color-cherry);
-  font-family: var(--iosevka);
-}
-
-.chord::before {
-  content: attr(data-chord);
-  position: absolute;
-  top: 0;
-  left: 0;
-  white-space: nowrap;
-  font-size: small;
-}
-
-[data-chords="hidden"] .chord {
-  display: none;
 }

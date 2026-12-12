@@ -2,7 +2,7 @@
 
 import { type ReactNode, useState } from "react";
 
-export function Songbook({ children }: { children: ReactNode }) {
+export default function Songbook({ children }: { children: ReactNode }) {
   const [showChords, setShowChords] = useState(false);
 
   return (
@@ -10,7 +10,7 @@ export function Songbook({ children }: { children: ReactNode }) {
       <button
         type="button"
         className="chord-toggle"
-        aria-label="Toggle chords"
+        aria-label={showChords ? "Schovat akordy" : "Zobrazit akordy"}
         aria-pressed={showChords}
         onClick={() => setShowChords((visible) => !visible)}
       >

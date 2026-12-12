@@ -8,14 +8,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import React from "react";
 import { boolean, optional, record, string } from "typescript-json-decoder";
-import {
-  collectHeadings,
-  type HeadingMarker,
-  markdownConfig,
-  parseMarkdownWithChords,
-} from "@/src/markdoc";
+import { Heading, TableOfContents } from "@/src/components";
+import { collectHeadings, markdownConfig } from "@/src/markdoc";
 import { getFilesRecursively } from "@/src/utils";
-import { Songbook } from "./songbook";
 
 type Params = {
   slug: string;
@@ -31,12 +26,8 @@ export default async function PostPage({ params }: Props) {
   if (!existsSync(path)) {
     notFound();
   }
-  const source = await slurp(path);
-  const { data } = matter(source);
-  const { songbookmode = false } = decodeFrontmatter(data);
-  const ast = songbookmode
-    ? parseMarkdownWithChords(source)
-    : Markdoc.parse(source);
+  const source = await readFile(path, "utf-8");
+  const ast = Markdoc.parse(source);
   const content = Markdoc.transform(ast, markdownConfig);
   const headings = collectHeadings(content);
   const renderedContent = Markdoc.renderers.react(content, React, {
@@ -53,54 +44,10 @@ export default async function PostPage({ params }: Props) {
           <Link href="/">← zoul.cz</Link>
         </div>
       )}
-      {songbookmode ? (
-        <Songbook key={slug}>{renderedContent}</Songbook>
-      ) : (
-        renderedContent
-      )}
+      {renderedContent}
     </div>
   );
 }
-
-//
-// Content Render
-//
-
-/** Custom heading component that generates an anchor to link to */
-const Heading = ({
-  id,
-  children,
-  level,
-}: {
-  children: React.ReactNode;
-  id: string | undefined;
-  level: number;
-}) => {
-  // biome-ignore lint/suspicious/noExplicitAny: keyof JSX.IntrinsicElements no longer works, whatever
-  const Tag = `h${level}` as any;
-  return (
-    <Tag id={id}>
-      {children}
-      {id && level > 1 && (
-        <a href={`#${id}`} className="heading-anchor">
-          #
-        </a>
-      )}
-    </Tag>
-  );
-};
-
-const TableOfContents = (headingMarkers: Array<HeadingMarker>) => () => (
-  <ol className="table-of-contents">
-    {headingMarkers
-      .filter(({ level }) => level > 1)
-      .map((marker) => (
-        <li key={marker.id}>
-          <a href={`#${marker.id}`}>{marker.title}</a>
-        </li>
-      ))}
-  </ol>
-);
 
 //
 // Data Generation
@@ -129,7 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!existsSync(path)) {
     notFound();
   }
-  const source = await slurp(path);
+  const source = await readFile(path, "utf-8");
   const { data } = matter(source);
   const { title, image, description } = decodeFrontmatter(data);
   return {
@@ -145,8 +92,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 //
 // Helpers
 //
-
-const slurp = (path: string) => readFile(path, "utf-8");
 
 const postPathForSlug = (slug: string) =>
   join(process.cwd(), "content", `${slug}.md`);

@@ -1,10 +1,3 @@
----
-title: Koledomat
-image: https://i.ohlasy.info/i/7d40d245.jpg
-description: Vánoční roadshow se zpěvy a harmoniem
-songbookmode: true
----
-
 # Koledomat
 
 {% table_of_contents /%}
