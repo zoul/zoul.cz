@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import React from "react";
-import { optional, record, string } from "typescript-json-decoder";
+import { boolean, optional, record, string } from "typescript-json-decoder";
 import {
   collectHeadings,
   type HeadingMarker,
@@ -31,8 +31,11 @@ export default async function PostPage({ params }: Props) {
     notFound();
   }
   const source = await slurp(path);
-  // TBD: Should we make chords opt-in?
-  const ast = parseMarkdownWithChords(source);
+  const { data } = matter(source);
+  const { songbookmode = false } = decodeFrontmatter(data);
+  const ast = songbookmode
+    ? parseMarkdownWithChords(source)
+    : Markdoc.parse(source);
   const content = Markdoc.transform(ast, markdownConfig);
   const headings = collectHeadings(content);
   const renderedContent = Markdoc.renderers.react(content, React, {
@@ -147,4 +150,5 @@ const decodeFrontmatter = record({
   title: string,
   description: optional(string),
   image: optional(string),
+  songbookmode: optional(boolean),
 });

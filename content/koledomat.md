@@ -1,8 +1,8 @@
 ---
-
 title: Koledomat
 image: https://i.ohlasy.info/i/7d40d245.jpg
 description: Vánoční roadshow se zpěvy a harmoniem
+songbookmode: true
 ---
 
 # Koledomat
@@ -32,15 +32,15 @@ povídajú, povídajú,\
 
 ## 2. Čas radosti veselosti
 
-Čas radosti veselosti\
-světu nastal nyní
+[D]Čas ra[A]dosti [G]vese[D]losti\
+[emi]světu na[A]stal [D]nyní
 
-neb bůh věčný nekonečný\
-narodil se z panny.
+[D]neb bůh [A]věčný [G]neko[D]nečný\
+[emi]narodil [A]se [D]z panny.
 
-V městečku Betlémě\
-v jesličkách na slámě,\
-leží malé pacholátko na zimě.
+[D]V městečku [A]Betlé[D]mě\
+[F♯mi]v jesličkách [emi]na slá[hmi]mě,\
+[D]leží [A]malé [G]pacho[D]látko [emi]na [A]zi[D]mě.
 
 Co jsme všichni lidé hříšní\
 radostně čekali\
@@ -52,10 +52,10 @@ pacholátku nemluvnátku zpívejme.
 
 ## 3. Den přeslavný
 
-Den přeslavný jest k nám přišel,\
-v němž má býti každý vesel.\
-Radujme se, veselme se,\
-v tomto novém roce.
+[dmi]Den přeslav[A]ný jest [dmi]k nám [C]při[F]šel,\
+[dmi]v němž má [A]býti kaž[dmi]dý [C]ve[F]sel.\
+Ra[F]dujme [C]se, ve[dmi]selme [A]se,\
+[dmi]v tomto [gmi]novém [A]ro[dmi]ce.
 
 Abysme k Vám za rok přišli,\
 A Vás ve zdraví zas našli.\
@@ -69,10 +69,10 @@ v tomto novém roce.
 
 ## 4. Chtíc aby spal
 
-Chtíc, aby spal, tak zpívala synáčkovi\
-Matka, jež ponocovala, miláčkovi:\
-Nynej, rozkošné děťátko, Synu Boží!\
-Nynej, nynej, nemluvňátko, světa zboží!
+[A]Chtíc, aby [D]spal, tak [A]zpíva[D]la [G]sy[D]náč[A]ko[D]vi\
+[A]Matka, jež [hmi]pono[A]cova[D]la, [G]mi[D]láč[A]ko[D]vi:\
+[D]Nynej, [A]roz[D]koš[A]né [hmi]děťát[A]ko, [G]Synu [A]Boží!\
+[D]Nynej, [A]ny[D]nej, [A]ne[D]mluv[G]ňát[A]ko, [emi]světa [A]zbo[D]ží!
 
 Ó fialo, ó lilium, ó růže má!\
 Nynej, vonné konvalium, zahrádko má!\
@@ -86,11 +86,11 @@ se mnou k Bohu přiklekněte, národové!
 
 ## 5. Já bych rád k betlému
 
-Já bych rád k Betlému,\
-k Ježíšku malému.\
-Mám doma křepeličku\
-a pěknou žežuličku,\
-ty mu odvedu.
+[C]Já bych [ami]rád k [dmi]Betlé[G]mu,\
+[C]k Ježíš[ami]ku [hmi]malé[G]mu.\
+[C]Mám doma [dmi]křepelič[G]ku\
+[C]a pěknou [dmi]žežulič[G]ku,\
+[C]ty mu [G]odve[C]du.
 
 Bude žežulička,\
 vyrážet Ježíška.\
