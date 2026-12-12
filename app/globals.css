@@ -109,6 +109,10 @@ hr {
   cursor: pointer;
 }
 
+.chord-toggle[aria-pressed="false"] {
+  opacity: 0.6;
+}
+
 .chord-toggle:active {
   transform: translateY(1px);
   box-shadow:
