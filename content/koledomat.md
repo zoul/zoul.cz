@@ -232,10 +232,10 @@ Já tě budu kolíbat!
 
 ## 11. Pásli ovce Valaši
 
-Pásli ovce valaši\
+[B]Pásli ovce valaši\
 pri Betlemském salaši.\
-Hajdom hajdom tydlidom,\
-hajdom hajdom tydlidom
+[B]Hajdom [(gm)]hajdom [(F)]tydli[(B)]dom,\
+[B]hajdom [(gm)]hajdom [(F)]tydli[(B)]dom
 
 Anděl se jim ukázal,\
 do Betléma jít kázal.\
@@ -259,36 +259,36 @@ hajdom hajdom tydlidom
 
 ## 12. Purpura
 
-Tiše a ochotně\
+[C]Tiše a ochotně\
 purpura na plotně\
-voní, stále voní,\
-nikdo si nevšímá\
-jak život mění se v dým.
+[F]voní, stále [C]voní,\
+[C]nikdo si nevšímá\
+[am]jak život mění se v [G]dým.
 
-Snad jenom v podkroví\
+[C]Snad jenom v podkroví\
 básníci bláhoví\
-pro ni, slzy roní,\
-hrany jí odzvoní\
-rampouchem křišťálovým.
+[F]pro ni, slzy [C]roní,\
+[C]hrany jí odzvoní\
+[G]rampouchem křišťálo[C]vým.
 
-Slunce se vynoří,\
+[F]Slunce se vynoří,\
 hned však se k pohoří\
-skloní, rychle skloní,\
-a pak se dostaví\
-dlouhá a pokojná noc.
+[C]skloní, rychle skloní,\
+[am]a pak se dostaví\
+[D]dlouhá a pokojná [G]noc.
 
-Tiše a ochotně\
+[C]Tiše a ochotně\
 purpura na plotně\
-voní, stále voní,\
-po ní k nám vklouzlo\
-to tajemné kouzlo Vánoc.
+[F]voní, stále [C]voní,\
+[C]po ní k nám vklou[F]zlo[C]\
+to [G]tajemné kouzlo Vá[C]noc.
 
 ## 13. Slyšte, slyšte, pastuškové
 
-Slyšte, slyšte pastuškové,\
-jaké znějí zpěvy nové\
-v této noční hodině\
-u betlémské jeskyně.
+[D]Slyšte, [A]slyšte [D]pastuš[A]kové,\
+[D]jaké [A]znějí [D]zpěvy [A]nové\
+[hm]v této [A]noční [D]ho[G]di[A]ně\
+[D]u bet[A]lémské jesky[D]ně.
 
 Děťátko to jest syn Boží,\
 odněho jest všecko zboží,\
@@ -302,10 +302,10 @@ roztomilé pacholátko.
 
 ## 14. Štědrej večír nastal
 
-Štědrej večer nastal,\
-Štědrej večer nastal,\
-koledy přichystal,\
-koledy přichystal.
+[B]Štědrej [F]večer nas[B]tal,\
+Štědrej [E♭]večer nastal,\
+[F]kole[B]dy přichystal,\
+kole[F]dy přichys[B]tal.
 
 Panímámo vstaňte,\
 panímámo vstaňte,\
@@ -319,14 +319,14 @@ koledy nám dala.
 
 ## 15. Štědrýho dne o půlnoci
 
-Štedrýho dne o půlnoci\
-šli od východu mudrci.\
-Hlasem zpívají,\
+[A]Štedrýho dne [c♯m]o půl[D]no[A]ci\
+[A]šli od [hm]východu mudr[E]ci.\
+[A]Hlasem zpívají,\
 radost zvěstují:
 
-Narodil se nám,\
-nebes země pán,\
-zpívají.
+[A]Naro[E]dil se nám,\
+[f♯m]nebes [D]země pán,\
+[E]zpíva[A]jí.
 
 Narodil se o půlnoci\
 ten Mesiáš přežádoucí.\
@@ -347,10 +347,10 @@ veselou.
 
 ## 16. Štěstí, zdraví, pokoj svatý
 
-Štěstí, zdraví, pokoj svatý vinšujeme vám,\
-nejprv panu hospodáři pak našim dítkám.\
-Zdaleka se béřeme, novinu vám neseme,\
-co jest se nám přihodilo v městě Betlémě.
+[C]Štěstí, zdraví, [G]pokoj svatý [C]vinšu[G]jeme [C]vám,\
+[C]nejprv panu [G]hospodáři [C]pak na[G]šim dít[C]kám.\
+[C]Zdaleka se béřeme, novinu vám neseme,\
+[C]co jest se nám [G]přihodilo v [C]městě [G]Betlé[C]mě.
 
 Narodil se tam synáček posílá mě k vám,\
 by jste mu koledu dali – však já mu ji dám.\
@@ -365,12 +365,12 @@ Dítko to je bohatý, v nebi vám to zaplatí,\
 
 ## 17. Tichá noc
 
-Tichá noc, svatá noc,\
-jala lid v blahý klid.\
-Dvé jen srdcí tu v Betlémě bdí,\
-hvězdy při svitu u jeslí dlí,\
-v nichž malé děťátko spí,\
-v nichž malé děťátko spí.
+[G]Tichá noc, svatá noc,\
+[D]jala lid [G]v blahý klid.\
+[C]Dvé jen srdcí tu v [G]Betlémě bdí,\
+[C]hvězdy při svitu [G]u jeslí dlí,\
+[D]v nichž malé děťátko [G]spí[em],\
+[G]v nichž malé [D]děťátko [G]spí.
 
 Tichá noc, svatá noc!\
 Co anděl vyprávěl,\
@@ -381,8 +381,8 @@ přišel Kristus Pán!“
 
 ## 18. V půlnoční hodinu
 
-V půlnoční hodinu anděl se zjevuje,\
-radostnou novinu pastýřům zvěstuje.
+[F]V půlnoč[dm]ní [B]ho[C]di[F]nu [C]anděl se [dm]zjevu[C]je,\
+[B]radostnou [C]novinu [F]pastýřům [C]zvěs[C]tu[F]je.
 
 Nebes Pán naplnil sliby své zajisté,\
 Kristus se narodil z Matičky přečisté.
