@@ -15,6 +15,7 @@ import {
   parseMarkdownWithChords,
 } from "@/src/markdoc";
 import { getFilesRecursively } from "@/src/utils";
+import { Songbook } from "./songbook";
 
 type Params = {
   slug: string;
@@ -52,7 +53,11 @@ export default async function PostPage({ params }: Props) {
           <Link href="/">← zoul.cz</Link>
         </div>
       )}
-      {renderedContent}
+      {songbookmode ? (
+        <Songbook key={slug}>{renderedContent}</Songbook>
+      ) : (
+        renderedContent
+      )}
     </div>
   );
 }
