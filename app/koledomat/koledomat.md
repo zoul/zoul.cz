@@ -350,7 +350,7 @@ by jste mu koledu dali – však já mu ji dám.\
 Chlebíčka nechce bráti, nakrmila ho máti,\
 rač tolárek, neb dukátek máte poslati.
 
-Pěkně Prosím, odpusťte mně,\
+Pěkně prosím, odpusťte mně,\
 nemám tu kdy stát.\
 Ještě musím do Betléma dítko kolíbat.\
 Dítko to je bohatý, v nebi vám to zaplatí,\
