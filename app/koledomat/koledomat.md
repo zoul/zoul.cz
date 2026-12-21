@@ -398,9 +398,9 @@ Nebesa se otevřely.
 
 ## 20. Vánoční
 
-[C]Tomu, kdo [A7]pro žal hlavu [Dm]věší,[D7]\
-[G]na nebi hvězda [Cmaj]září,\
-[Fmaj]zahání tmu a smutné [Dm]těší,[D7]\
+[C]Tomu, kdo [am7]pro žal hlavu [dm]věší,[dm7]\
+[G7]na nebi hvězda [Cmaj]září,\
+[Fmaj]zahání tmu a smutné [dm]těší,[dm7]\
 [G]osuší slzy z [Cmaj]tváří.
 
 Sníh na dlani tě bude hřát\
@@ -412,10 +412,10 @@ a králem bude dítě.
 
 ## 21. Jak jsi krásné neviňátko
 
-Jak jsi krásné neviňátko\
-vprostřed bídy nebožátko.\
-Před tebou padáme,\
-dary své skládáme.
+[C]Jak jsi krásné [G]nevi[C]ňátko\
+[C]vprostřed [am]bídy [dm]ne[G]bo[C]žátko.\
+[C]Před tebou [G7]padá[C]me,\
+[C]da[am]ry své [dm]sklá[G]dá[C]me.
 
 Já ti nesu dvě kožičky,\
 by zahřály tvé nožičky,\
@@ -439,22 +439,22 @@ všeci prozpěvujú.
 
 ## 22. Z jedné strany chvojka
 
-Z jedné strany chvojka,\
-z druhé borověnka,\
-pásli ovce pastuškové,\
-jedli kaši z hrnka.
+[C]Z jedné strany chvojka,\
+[F]z druhé boro[C]věnka,\
+|: [F]pásli ovce [C]pastuškové,\
+[G7]jedli kaši [C]z hrnka. :|
 
 Přiletěl k nim anděl,\
 aby jim pověděl,\
-že se Kristus Pán narodil,\
-aby každý věděl.
+|: že se Kristus Pán narodil,\
+aby každý věděl. :|
 
 ## 23. Stojí vrba košatá
 
-Stojí vrba košatá,\
-hej, hej, koleda,\
-na ní koza rohatá,\
-hej, hej, koleda.
+[D]Stojí vrba košatá,\
+[D]hej, hej, kole[A]da,\
+[D]na ní [A7]koza [D]roha[A]tá,\
+[D]hej, [G]hej, [A]kole[D]da.
 
 Přišel za ní kmotr vlk,\
 hej, hej, koleda,\
@@ -475,10 +475,10 @@ hej, hej, koleda.
 
 ## 24. Dej Bůh štěstí
 
-Dej Bůh štěstí tomu domu,\
-my zpíváme, víme komu,\
-malému děťátku, Kristu Jezulátku,\
-dnes v Betlémě narozenému.
+[C]Dej [F]Bůh štěstí tomu [G]do[C]mu,\
+[C]my [F]zpíváme, víme [G]ko[C]mu,\
+malému dě[G]ťát[C]ku, [C]Kristu Jezu[G]lát[C]ku,\
+[C]dnes v [F]Bet[C]lé[am]mě [dm]naroze[G]né[C]mu.
 
 On rozdává štědrovníčky,\
 jabka, hrušky a trojníčky,\
@@ -487,7 +487,7 @@ dejž vám Pán Bůh své požehnání.
 
 ## 25. Koleda, koleda Štěpáne
 
-Koleda, koleda, Štěpáne!\
+[H]Koleda, koleda, Štěpáne!\
 co to neseš ve džbáně?\
 Nesu, nesu koledu,\
 upad jsem s ní na ledu,\
@@ -497,16 +497,16 @@ co mám smutný dělati?\
 musím jinou žebrati.\
 Koledu mi dejte,\
 jen se mi nesmějte!\
-Koledu mi dali,\
-přece se mi smáli.
+Koledu mu dali,\
+přece se mu smáli.
 
 ## 26. Veselé vánoční hody
 
-Veselé vánoční hody,\
-zpívejte dítky koledy,\
-o tom, co se vskutku stalo,\
-že se lidem narodilo\
-děťátko.
+[A]Veselé vá[D]no[A]ční [E]ho[A]dy,\
+[A]zpívejte dít[D]ky [A]ko[E]le[A]dy,\
+[A]o tom, co se [E]vskutku stalo,\
+[A]že se lidem [E]narodilo\
+[A]dě[E]ťát[A]ko.
 
 Potmě leží, nemá svíčičky,\
 na nebi mu svítí hvězdičky.\
@@ -522,12 +522,12 @@ děťátko.
 
 ## 27. Slyšeli jsme v Betlémě
 
-Slyšeli jsme v Betlémě,\
-že tam leží na seně\
-to překrásné pacholátko,\
-roztomilé Jezulátko,\
-Josef s matkou je hlídá,\
-Josef s matkou je hlídá.
+[D]Slyšeli jsme v Betlémě,\
+[D]že tam leží [A]na se[D]ně\
+[D]to překrásné pacho[G]látko,\
+[A]ušlechtilé Jezu[D]látko,\
+[D]Josef s matkou je hlídá,\
+[D]vůl a osel [A]zahří[D]vá.
 
 Přišli jsou tam pastýři,\
 chtěli hráti na dudy,\
