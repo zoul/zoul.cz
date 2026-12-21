@@ -6,7 +6,7 @@
 
 [C]Byla cesta, [D♭/fm]byla ušla[C]paná,\
 byla cesta, byla ušlapaná,\
-[C]kdo ju [D♭]šlapal, [C]kdo ju [D♭]šlapal?\
+[C]kdo ju [fm]šlapal, [C]kdo ju [fm]šlapal?\
 [bm]Matka Krista [C]Pána.\
 Kdo ju šlapal, kdo ju šlapal?\
 Matka Krista Pána.
@@ -31,22 +31,23 @@ povídajú, povídajú,\
 [D]neb bůh [A]věčný [G]neko[D]nečný\
 [em]narodil [A]se [D]z panny.
 
-[D]V městečku [A]Betlé[D]mě\
+|: [D]V městečku [A]Betlé[D]mě\
 [F♯m]v jesličkách [em]na slá[hm]mě,\
-[D]leží [A]malé [G]pacho[D]látko [em]na [A]zi[D]mě.
+[D]leží [A]malé [G]pacho[D]látko [em]na [A]zi[D]mě. :|
 
 Co jsme všichni lidé hříšní\
 radostně čekali\
 to andělé dnes vesele\
 nám jsou zvěstovali.\
-A proto šplesejme\
+
+|: A protož plesejme\
 všichni se radujme\
-pacholátku nemluvnátku zpívejme.
+pacholátku nemluvnátku zpívejme. :|
 
 ## 3. Den přeslavný
 
 [dm]Den přeslav[A]ný jest [dm]k nám [C]při[F]šel,\
-[dm]v němž má [A]býti kaž[dm]dý [C]ve[F]sel.\
+[dm]v němž má [C]býti kaž[F]dý [C]ve[F]sel.\
 Ra[F]dujme [C]se, ve[dm]selme [A]se,\
 [dm]v tomto [gm]novém [A]ro[dm]ce.
 
@@ -98,7 +99,7 @@ Zdráv buď (již) Ježíšku!
 [D]Já malý [hm]přicházím [em]kole[A]do[D]vat,\
 [D]co umím [hm]o Kristu [em]prozpě[A]vo[D]vat,\
 [D]že se na[A]rodil [D]v Betlémě [A]v chlívě,\
-[A]chci zvěsto[D]vat.
+[D]chci zvě[A]sto[D]vat.
 
 Chudý je, nahý je, trpí zimu;\
 kdybych měl, co bych chtěl, dal bych jemu,\
@@ -110,17 +111,12 @@ budete po smrti za to vzati\
 do nebe jistě, pravím na místě,\
 mezi svatý.
 
-Jestli nic nedáte, nebroukejte\
-a na mé zpívání nefoukejte!\
-Až větší budu, líp zpívat budu,\
-jen počkejte!
-
 ## 7. Kristus pán se narodil
 
 [C]Kris[G]tus [C]pán [dm]se [em]naro[C]dil,\
 [C]Kris[G]tus [C]pán [em]se [dm]na[G]ro[C]dil,\
 [C]po ko[dm]ledi[em]čce cho[F]dil,\
-[G]po [C]ko[G]ledičce cho[C]dil.
+[G]po [C]ko[G]le[em]dič[dm]ce [G]cho[C]dil.
 
 Chodil po ní celý den,\
 chodil po ní celú noc,\
@@ -136,7 +132,7 @@ budem zpívať o Bohu.
 
 [C]Narodil [D]se [G]Kris[C]tus [G]Pán, [D]veselme [G]se,\
 [G]z růže kvítek [C]vykvet [G]nám, [C]ra[F]duj[G]me [C]se.\
-[C]Z života čis[G]té[C]ho, z rodu královs[G]ké[am]ho,\
+[C]Z života čis[G]té[C]ho, z rodu královs[G]ké[C7]ho,\
 [F]nám, [dm]nám [G]narodil [C]se.
 
 Jenž prorokován jest, veselme se,\
@@ -159,10 +155,10 @@ nám, nám narodil se.
 ## 9. Nesem vám noviny
 
 [C]Nesem [F]vám [C]novi[F]ny, [C]poslou[G]chej[C]te,\
-[C]z betléms[F]ké [C]kraji[F]ny, [G]pozor dej[C]te.\
+[C]z betléms[F]ké [C]kraji[F]ny, [C]pozor [G]dej[C]te.\
 [C]Slyšte je pilně a neomyl[G]ně,\
 [C]slyšte je pilně a neomyl[G]ně,\
-[C]rozjí[G]mej[C]te.
+[em]rozjí[G]mej[C]te.
 
 Syna porodila čistá panna,\
 v jesličky vložila Krista pána,\
@@ -226,9 +222,9 @@ Já tě budu kolíbat!
 ## 11. Pásli ovce Valaši
 
 [B]Pásli ovce valaši\
-pri Betlemském salaši.\
-[B]Hajdom [(gm)]hajdom [(F)]tydli[(B)]dom,\
-[B]hajdom [(gm)]hajdom [(F)]tydli[(B)]dom
+pri betlemském salaši.\
+[B]Hajdom [(gm)]hajdom [F]tydli[B]dom,\
+[B]hajdom [(gm)]hajdom [F]tydli[B]dom
 
 Anděl se jim ukázal,\
 do Betléma jít kázal.\
@@ -273,8 +269,8 @@ hned však se k pohoří\
 [C]Tiše a ochotně\
 purpura na plotně\
 [F]voní, stále [C]voní,\
-[C]po ní k nám vklou[F]zlo[C]\
-to [G]tajemné kouzlo Vá[C]noc.
+[C]po ní k nám vklou[F]zlo\
+[C]to [G]tajemné kouzlo Vá[C]noc.
 
 ## 13. Slyšte, slyšte, pastuškové
 
@@ -288,17 +284,12 @@ odněho jest všecko zboží,\
 a zde leží maličký,\
 synek chudé matičky.
 
-Vůl a oslíček tam stáli,\
-a na Pána jsou dýchali,\
-zahřívali nemluvňátko,\
-roztomilé pacholátko.
-
 ## 14. Štědrej večír nastal
 
-[B]Štědrej [F]večer nas[B]tal,\
-Štědrej [E♭]večer nastal,\
-[F]kole[B]dy přichystal,\
-kole[F]dy přichys[B]tal.
+[C]Štědrej [dm]večer [G]nas[C]tal,\
+[C]Štědrej [dm]večer nastal,\
+[G]kole[C]dy přichystal,\
+[am]kole[dm]dy při[G]chys[C]tal.
 
 Panímámo vstaňte,\
 panímámo vstaňte,\
@@ -313,12 +304,12 @@ koledy nám dala.
 ## 15. Štědrýho dne o půlnoci
 
 [A]Štedrýho dne [c♯m]o půl[D]no[A]ci\
-[A]šli od [hm]východu mudr[E]ci.\
+[A]šli od [hm]výcho[E]du mudrci.\
 [A]Hlasem zpívají,\
-radost zvěstují:
+radost [c♯m]zvěstu[f♯m]jí:
 
 [A]Naro[E]dil se nám,\
-[f♯m]nebes [D]země pán,\
+[f♯m]nebes [c♯m]země[D] pán,\
 [E]zpíva[A]jí.
 
 Narodil se o půlnoci\
@@ -362,7 +353,7 @@ Dítko to je bohatý, v nebi vám to zaplatí,\
 [D]jala lid [G]v blahý klid.\
 [C]Dvé jen srdcí tu v [G]Betlémě bdí,\
 [C]hvězdy při svitu [G]u jeslí dlí,\
-[D]v nichž malé děťátko [G]spí[em],\
+[D]v nichž malé děťátko [em]spí[A7],\
 [G]v nichž malé [D]děťátko [G]spí.
 
 Tichá noc, svatá noc!\
@@ -375,7 +366,7 @@ přišel Kristus Pán!“
 ## 18. V půlnoční hodinu
 
 [F]V půlnoč[dm]ní [B]ho[C]di[F]nu [C]anděl se [dm]zjevu[C]je,\
-[B]radostnou [C]novinu [F]pastýřům [C]zvěs[C]tu[F]je.
+[Gm]radostnou [B]novinu [F]pastýřům [gm]zvěs[C]tu[F]je.
 
 Nebes Pán naplnil sliby své zajisté,\
 Kristus se narodil z Matičky přečisté.
@@ -385,9 +376,9 @@ zprávu tu povězte po cestě každému.
 
 ## 19. Myšlenka a skutek
 
-Šla Maria do kláštera\
-šla Maria do kláštera\
-Tam synáčka porodila.
+[dm]Šla Maria do klášte[A]ra\
+[gm]šla Maria do klášte[A]ra\
+[A]Tam synáčka porodi[dm]la.
 
 Porodila i povila\
 Porodila i povila,\
