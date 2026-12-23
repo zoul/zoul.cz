@@ -223,28 +223,28 @@ Já tě budu kolíbat!
 
 [B]Pásli ovce valaši\
 pri betlemském salaši.\
-[B]Hajdom [(gm)]hajdom [F]tydli[B]dom,\
-[B]hajdom [(gm)]hajdom [F]tydli[B]dom
+|: [B]Hajdom [(gm)]hajdom [F]tydli[B]dom,\
+[B]hajdom [(gm)]hajdom [F]tydli[B]dom :|
 
 Anděl se jim ukázal,\
 do Betléma jít kázal.\
-Hajdom hajdom tydlidom,\
-hajdom hajdom tydlidom
+|: Hajdom hajdom tydlidom,\
+hajdom hajdom tydlidom :|
 
 Běžte lidé, pospěšte,\
 Ježíška tam najdete.\
-Hajdom hajdom tydlidom,\
-hajdom hajdom tydlidom
+|: Hajdom hajdom tydlidom,\
+hajdom hajdom tydlidom :|
 
 On tam leží v jesličkách,\
 zavinutý v plenčičkách.\
-Hajdom hajdom tydlidom,\
-hajdom hajdom tydlidom
+|: Hajdom hajdom tydlidom,\
+hajdom hajdom tydlidom :|
 
 Maria ho kolébá,\
 svatý Josef mu zpěvá.\
-Hajdom hajdom tydlidom,\
-hajdom hajdom tydlidom
+|: Hajdom hajdom tydlidom,\
+hajdom hajdom tydlidom :|
 
 ## 12. Purpura
 
