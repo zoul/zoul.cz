@@ -38,7 +38,7 @@ povídajú, povídajú,\
 Co jsme všichni lidé hříšní\
 radostně čekali\
 to andělé dnes vesele\
-nám jsou zvěstovali.\
+nám jsou zvěstovali.
 
 |: A protož plesejme\
 všichni se radujme\
