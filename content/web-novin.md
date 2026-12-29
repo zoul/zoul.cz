@@ -4,6 +4,8 @@ image: https://i.ohlasy.info/i/9a7da225.jpeg
 description: Technické úvahy nad webem našich novin, zejména jeho stěhováním na evropskou infrastrukturu
 ---
 
+# Jak děláme noviny
+
 Provozujeme už od roku 2015 [web našich regionálních novin](https://ohlasy.info). Chci se trochu pozastavit nad jeho technickou stránkou, zejména nad nedávným stěhováním na evropskou infrastrukturu – s drzým předpokladem, že by to někoho mohlo zajímat.
 
 Už [od začátku](https://github.com/Ohlasy/ohlasy/commit/d5619617d87aad6205fbb0030b0442cb20f85c33) jde převážně o statický web, o generování HTML se staral nejdřív [Jekyll](https://jekyllrb.com) a následně [Next.js](https://nextjs.org). Fotky máme uložené bokem, protože jsou dohromady hodně velké a ukládat je do repozitáře by bylo hodně nepraktické.
