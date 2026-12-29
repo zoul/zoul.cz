@@ -72,6 +72,8 @@ Druhá klíčová otázka samozřejmě je, jestli je složitost výsledného ře
 
 A pokud jde o přenositelnost, znovu bych celý web stěhovat samozřejmě nechtěl, ale jelikož používáme docela běžné stavební bloky (Object Storage, CDN, kontejnery), nebyla by to žádná tragédie.
 
+---
+
 Zdrojový kód [najdete na GitHubu](https://github.com/Ohlasy/ohlasy), případně můžete zrovna kouknout na [frontend](https://github.com/Ohlasy/ohlasy/tree/master/web), [backend](https://github.com/Ohlasy/ohlasy/tree/master/backend) nebo [infra](https://github.com/Ohlasy/ohlasy/tree/master/infra).
 
 Kdybyste měli nějaké reakce nebo připomínky, pište na <zoul@zoul.cz> nebo [komentujte na Mastodonu](https://boskovice.social/@zoul/117870126752540501), budu rád.
