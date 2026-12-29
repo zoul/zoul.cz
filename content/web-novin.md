@@ -38,7 +38,7 @@ Velkou výhodou S3 je, že se z původně soukromé služby stal obecně uznáva
 
 Nejdřív jsme Object Storage používali pro distribuci dat přímo, ale nedoporučuje se to, protože parametry služby na to nejsou stavěné. Proto jsme před Object Storage postavili ještě CDN od [Bunny](https://bunny.net), které logicky nabízí nižší latenci a podobně.
 
-(Bunny nabízí i přímo Object Storage. Kompatibilitu s S3 ještě nemají dovařenou, ale nejspíš tam časem data od Hetzneru přesuneme, abychom neměli věci zbytečně roztahané.)
+(Bunny nabízí i přímo [Object Storage](https://bunny.net/storage/). Kompatibilitu s S3 ještě nemají dovařenou, ale nejspíš tam časem data od Hetzneru přesuneme, abychom neměli věci zbytečně roztahané.)
 
 # Obrázková pipeline
 
