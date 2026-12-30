@@ -32,7 +32,7 @@ V našem případě migrace z Vercelu vyžadovala nějak vyřešit zejména CDN,
 
 # Object Storage a CDN
 
-Nejjednodušší byla ta CDN, kterou používáme například pro distribuci fotek, příloh nebo podcastů. (V úplných začátcích jsme fotky strkali na [imgur](https://imgur.com), které dovolovalo [hotlinking](https://en.wikipedia.org/wiki/Inline_linking), ale už tato krátká zmínka je pro mě zdrojem velikých rozpaků, tak pojďme raději dál 😅) Pro uložení dat jsme původně používali AWS S3 a před ní CDN od Vercelu, tedy vlastně převlečený CloudFront.
+Nejjednodušší bylo migrovat CDN, kterou používáme například pro distribuci fotek, příloh nebo podcastů. (V úplných začátcích jsme fotky strkali na [imgur](https://imgur.com), které dovolovalo [hotlinking](https://en.wikipedia.org/wiki/Inline_linking), ale už tato krátká zmínka je pro mě zdrojem velikých rozpaků, tak pojďme raději dál 😅) Pro uložení dat jsme původně používali AWS S3 a před ní CDN od Vercelu, tedy vlastně převlečený CloudFront.
 
 Velkou výhodou S3 je, že se z původně soukromé služby stal obecně uznávaný protokol, kterým dnes mluví řada jiných služeb. My jsme zkusili [Hetzner Object Storage](https://www.hetzner.com/storage/object-storage/), který je právě s S3 kompatibilní, takže přechod byl ultra jednoduchý. Nejsem z téhle služby Hetzneru nadšený, výpadků je víc, než na kolik jsem byl zvyklý u AWS, ale je to v Evropě a vlastně nám to stačí.
 
