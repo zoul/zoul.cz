@@ -6,7 +6,7 @@ description: Rozumím hlavně vývoji softwaru, ale nebráním se ani jiným vě
 
 # Hledám práci!
 
-Zhruba od ledna až března, půl až celý úvazek. Rozumím hlavně vývoji softwaru, ale nebráním se ani jiným věcem. Moje pracovní zkušenosti v nejasném pořadí:
+Začít můžu někdy mezi lednem a březnem, na půl až celý úvazek. Rozumím hlavně vývoji softwaru, ale nebráním se ani jiným věcem. Moje pracovní zkušenosti v nejasném pořadí:
 
 # Česko.Digital (2019–26)
 
@@ -74,7 +74,7 @@ Hledám práci na dálku, mám s ní dost zkušeností a funguje mi. Můžu něk
 
 Preferuju produkty nebo služby s dopadem a je pro mě důležitá firemní kultura.
 
-Budu volný zhruba od ledna až března, na půl úvazku až celý úvazek.
+Začít můžu někdy mezi lednem a březnem, na půl až celý úvazek.
 
 ---
 
