@@ -54,7 +54,7 @@ Nejblíž mám pořád k technologiím.
 
 Produkční věci jsem dělal v Perlu, C, Objective-C, Swiftu, JavaScriptu a TypeScriptu. Sportovně jsem se zajímal třeba o Elm nebo Haskell, mám rád typy a funkcionální styl (s mírou). Umím běžné frontendové věci, jako je třeba React, CSS nebo Tailwind, a běžně dělám i na backendu.
 
-Mám nějaké znalosti devops a infrastruktury – GitHub Actions, CDN, S3, Docker a podobně. Nevyznám se v tom do hloubky, ale obyčejně vím, co chci, a umím to z toho vytáhnout.
+Mám nějaké znalosti devops a infrastruktury – GitHub Actions, CDN, S3, Docker a podobně. Nevyznám se v tom do hloubky, ale obyčejně vím, co chci, a umím to z toho vytáhnout. Většinou aniž by to vybuchlo v plamenech. (Už jsem někdy chybou v nastavení infra vyrobil účet za deset tisíc korun? Ano!)
 
 Umím o softwaru a systémech přemýšlet na různých vrstvách abstrakce a v různých fázích procesu – od uživatelského výzkumu přes návrh architektury a hooky v Reactu až po různé typy testování. Od konkrétních aplikací až po digitální strategii.
 
