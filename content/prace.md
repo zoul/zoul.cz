@@ -12,7 +12,7 @@ Zhruba od ledna až března, půl až celý úvazek. Rozumím hlavně vývoji so
 
 Byl jsem u [Česko.Digital](https://www.cesko.digital) od začátku do konce, nejdřív jako dobrovolník, pak jako placený člen týmu. Pomáhali jsme digitalizovat stát, zejména tím, že jsme různým neziskovkám pomáhali stavět či rozvíjet jejich digitální služby a kompetence. Věnovali jsme se ale i státní správě a [systémovým překážkám digitalizace](https://www.cesko.digital/projekty/sluzby-digital/home).
 
-Organizace byla hodně dynamická, takže jsem si sáhnul na hromadu věcí – od rozhovorů s důležitými stakeholdery přes návrh, programování a údržbu interní infrastruktury a nástrojů, konzultace digitálních služeb a produktů neziskovek až po péči o komunitu dobrovolníků nebo spolupráci na technické strategii organizace.
+Organizace byla hodně dynamická, takže jsem si sáhnul na hromadu věcí – od rozhovorů s důležitými stakeholdery přes návrh, programování a údržbu interní infrastruktury a nástrojů, [překlady publikací](https://github.com/cesko-digital/derisking-handbook), konzultace digitálních služeb a produktů neziskovek až po péči o komunitu dobrovolníků nebo spolupráci na technické strategii organizace.
 
 Naučil jsem se toho hrozně moc, zejména uvažovat nad digitálními službami v celkové perspektivě – tedy nejenom jak fungují po technické stránce, ale jaký problém vlastně mají pro své uživatele řešit, jak ho poznat a jak nejlépe dosáhnout výsledku v mezích reálných, často velmi omezených možností. A taky jak o technologiích srozumitelně a produktivně mluvit s lidmi, jejichž odbornost je primárně někde jinde.
 
