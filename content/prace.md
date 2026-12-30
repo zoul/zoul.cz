@@ -32,7 +32,7 @@ Naučil jsem se u toho strašně moc věcí, kromě konkrétního řemesla (psan
 
 # Tábor v Bělči (2020–)
 
-S kamarádem vedeme každý rok týdenní [letní tábor pro lidi s postižením](/belec/) v Bělči nad Orlicí. Jezdí na něj zhruba 25 klientů a klientek a k nim 30 dobrovolnických asistujících. Moje role je hlídat provoz a pečovat o tým, je to hodně zábavný a náročný týden.
+S kamarádem vedeme každý rok týdenní [letní tábor pro lidi s postižením](/belec/) v Bělči nad Orlicí. Jezdí na něj zhruba 25 klientů a klientek a k nim 30 dobrovolnických asistujících. Moje role je hlídat provoz a pečovat o tým, je to hodně zábavný a náročný týden. [Tady je o tom rozhovor](https://ceskybratr.cz/clanky/belec-je-nejlepsi-reklama-na-evangelickou-cirkev/).
 
 Učím se tady snášet pocit velké odpovědnosti a číst pokud možno neustále tým, abychom zavčas zachytili různé problémy a mohli pomoct. Běleč mi taky hodně pomohla naučit se komunikovat i s dramaticky odlišnými lidmi.
 
