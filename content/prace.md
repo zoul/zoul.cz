@@ -12,13 +12,13 @@ Zhruba od ledna až března, půl až celý úvazek. Rozumím hlavně vývoji so
 
 Byl jsem u [Česko.Digital](https://www.cesko.digital) od začátku do konce, nejdřív jako dobrovolník, pak jako placený člen týmu. Pomáhali jsme digitalizovat stát, zejména tím, že jsme různým neziskovkám pomáhali stavět či rozvíjet jejich digitální služby a kompetence. Věnovali jsme se ale i státní správě a [systémovým překážkám digitalizace](https://www.cesko.digital/projekty/sluzby-digital/home).
 
-Organizace byla hodně dynamická, takže jsem si sáhnul na hromadu věcí – od rozhovorů s důležitými stakeholdery přes návrh, programování a údržbu interní infrastruktury a nástrojů, [překlady publikací](https://github.com/cesko-digital/derisking-handbook), konzultace digitálních služeb a produktů neziskovek až po péči o komunitu dobrovolníků nebo spolupráci na technické strategii organizace.
+Organizace byla hodně dynamická, takže jsem si sáhnul na hromadu věcí – od návrhu, programování a údržby interní infrastruktury a nástrojů přes [překlady publikací](https://github.com/cesko-digital/derisking-handbook), konzultace digitálních služeb a produktů neziskovek až po péči o komunitu dobrovolníků a dobrovolnic nebo spolupráci na technické strategii organizace.
 
 Naučil jsem se toho hrozně moc, zejména uvažovat nad digitálními službami v celkové perspektivě – tedy nejenom jak fungují po technické stránce, ale jaký problém vlastně mají pro své uživatele řešit, jak ho poznat a jak nejlépe dosáhnout výsledku v mezích reálných, často velmi omezených možností. A taky jak o technologiích srozumitelně a produktivně mluvit s lidmi, jejichž odbornost je primárně někde jinde.
 
-# Vývoj aplikací pro iOS & macOS (2007–2018?)
+# Vývoj aplikací pro iOS & macOS (2007–18?)
 
-Když Apple vydal první iPhone, vrhli jsme se se dvěma kamarádi na vývoj aplikací pro něj; později jsme rozšířili záběr i na iPad a další zařízení od Applu. Udělali jsme řadu aplikací od her až po různé utility – k jedné hře jsem ještě našel [stařičké promo video](https://www.youtube.com/watch?v=iK0ZrLNDpMY).
+Když Apple vydal první iPhone, vrhli jsme se se dvěma kamarády na vývoj aplikací pro něj; později jsme rozšířili záběr i na iPad a další zařízení od Applu. Udělali jsme řadu aplikací od her až po různé utility – k jedné hře jsem ještě našel [stařičké promo video](https://www.youtube.com/watch?v=iK0ZrLNDpMY).
 
 Jako jediný programátor jsem měl na starost kompletní programování, nejdřív v Objective-C a C, později ve Swiftu. První iPhone nebyl moc silný hardwarově ani softwarově, takže jsem si hrál s texturami v OpenGL, zvukovými buffery, pointerovou aritmetikou, detekcí kolizí – zkrátka radost a krása. Pro macOS jsme vytvořili například správce oken. Psát kód, který sedí v systémové cestě pro zpracování všech událostí ze vstupních zařízení, je taktně řečeno stresující. Nicméně to fungovalo. Statisticky vzato 🙃
 
@@ -26,23 +26,23 @@ Jelikož jsme byli jen tři, byl jsem u všeho od úvodního návrhu aplikací p
 
 # Regionální noviny Ohlasy (2015–)
 
-S kamarádem jsme u nás v Boskovicích založili a provozujeme regionální noviny [Ohlasy](https://ohlasy.info). Vydali jsme přes dva tisíce článků, stovky dílů podcastu, desítky videí nebo šest knih. Pro noviny i píšu a občas moderuju, ale zejména se starám o provoz – [například web](/web-novin/), zvukovou techniku v podcastovém studiu, střih zvuku a videa, řízení projektů a podobně.
+S kamarádem jsme u nás v Boskovicích založili a provozujeme [Ohlasy](https://ohlasy.info), jedny z mála fungujících regionálních médií v ČR ([tady o nich mluvím s Davidem Klimešem](https://open.spotify.com/episode/5T9rx6oSOTgyELz8ALpgu5)). Vydali jsme přes dva tisíce článků, stovky dílů podcastu, desítky videí a šest knih. Pro noviny i píšu a občas moderuju, ale zejména se starám o provoz – [například web](/web-novin/), zvukovou techniku v podcastovém studiu, střih zvuku a videa, řízení projektů a podobně.
 
-Naučil jsem se u toho strašně moc věcí, kromě konkrétního řemesla (psaní, redakce textů, moderování, focení a podobně) zejména věci ze života organizace – jak založit a provozovat spolek, jak se vyznat v provozu a penězích, co potřebuje tým pro efektivní spolupráci a podobně. Kromě toho jsou noviny skvělá „škola komunitního života“, člověk v nich získá mnohem lepší cit pro to, jak funguje město a – když se na moment myšlenkově vrátíme k technice – velké lidské systémy obecně.
+Kromě konkrétního řemesla (psaní, redakce textů, moderování, focení a podobně) jsem se tady naučil zejména věci ze života organizace – jak založit a provozovat spolek, jak se vyznat v provozu a penězích, co potřebuje tým pro efektivní spolupráci a podobně. Kromě toho jsou noviny skvělá „škola komunitního života“, člověk v nich získá mnohem lepší cit pro to, jak funguje město a – když se na moment myšlenkově vrátíme k technice – velké lidské systémy obecně.
 
 # Tábor v Bělči (2020–)
 
-S kamarádem vedeme každý rok týdenní [letní tábor pro lidi s postižením](/belec/) v Bělči nad Orlicí. Jezdí na něj zhruba 25 klientů a klientek a k nim 30 dobrovolnických asistujících. Moje role je hlídat provoz a pečovat o tým, je to hodně zábavný a náročný týden. [Tady je o tom rozhovor](https://ceskybratr.cz/clanky/belec-je-nejlepsi-reklama-na-evangelickou-cirkev/).
+S kamarádem vedeme každý rok týdenní [letní tábor pro lidi s postižením](/belec/) v Bělči nad Orlicí. Jezdí na něj zhruba 25 klientů a klientek a k nim 30 dobrovolnických asistujících. Moje role je hlídat provoz a pečovat o tým. Je to hodně zábavný a náročný týden, [tady je o něm rozhovor](https://ceskybratr.cz/clanky/belec-je-nejlepsi-reklama-na-evangelickou-cirkev/).
 
-Učím se tady snášet pocit velké odpovědnosti a číst pokud možno neustále tým, abychom zavčas zachytili různé problémy a mohli pomoct. Běleč mi taky hodně pomohla naučit se komunikovat i s dramaticky odlišnými lidmi.
+Učím se tady snášet pocit velké odpovědnosti a číst pokud možno neustále tým, abychom zavčas zachytili různé problémy a mohli pomoct (TBD). Běleč mi taky hodně pomohla naučit se komunikovat i s dramaticky odlišnými lidmi.
 
 # Kulturní centrum Prostor (2019–)
 
-S kamarády jsme v Boskovicích založili kulturní a komunitní centrum [Prostor](https://www.prostor.wtf). Spolek jsem [nějakou dobu vedl](https://ohlasy.info/clanky/2020/10/rozhovor-znamenacek.html), pomáhal jsem *nastavit procesy* a zabydlet Panský dvůr, kde sídlíme. Od tahání beden a pájení mikrofonů přes zazdívání konzolí na světla až po kalendář akcí v Trellu.
+V Boskovicích jsme založili kulturní a komunitní centrum [Prostor](https://www.prostor.wtf). Spolek jsem [nějakou dobu vedl](https://ohlasy.info/clanky/2020/10/rozhovor-znamenacek.html), pomáhal jsem nastavit procesy a zabydlet Panský dvůr, kde sídlíme. Od tahání beden a pájení mikrofonů přes zazdívání konzolí na světla až po kalendář akcí v Trellu.
 
 Naučil jsem se na tom hodně o týmové spolupráci, zejména o týmech složených z hodně různých lidí. A taky jsem si poopravil vrozený perfekcionizmus a uvědomil si, že i věci, které považuju za nedokonalé, můžou mít velikou hodnotu.
 
-# Překlad knih (2002–2007?)
+# Překlad knih (2002–07?)
 
 Bezprostředně po škole jsem trpěl kocovinou z technologií, tak jsem pár let překládal knihy z angličtiny. Může to být dohromady třeba dvacítka titulů. [Některé jsou vidět tady](https://www.kosmas.cz/prekladatel/22415/tomas-znamenacek/), vesměs jde o technické věci, ale mezi zajímavější poslední tituly patří třeba [Moderní dějiny Británie](https://www.kosmas.cz/knihy/156594/dejiny-moderni-britanie/) nebo [Poincarého domněnka](https://www.kosmas.cz/knihy/146255/poincareho-domnenka/). (Konzultovat problémy z algebraické topologie bylo náročné nejen proto, že jim u nás pořádně rozumí jen pár lidí, ale taky proto, že můj odborný konzultant byl můj dřívější vyučující a trval na tom, že nestačí věci správně přeložit, ale musím jim i matematicky rozumět 🫣)
 
@@ -68,9 +68,18 @@ Umím vést lidi, ačkoliv jsem z toho nesvůj. Vedení týmu vnímám hlavně j
 
 Rád chodím, dvakrát jsem se prošel do Santiaga de Compostela a [jednou jsem přešel Pyreneje](https://fotky.zoul.cz/?t=9NTD6RAKCC#DmnGXEpbiYAiorEnoywZcHNfEyNapAxnUtwuq9d1LVsn). Mám rád hory, [Alpy zejména](https://fotky.zoul.cz/?t=SZYUNZBLAM#BR9nW56xwyFzWLnvFrbCyGMA3ShesGznEFqqWzQNEoTw). Rád fotím, digitálně i na film.
 
+# Co bych chtěl
+
+Hledám práci na dálku, mám s ní dost zkušeností a funguje mi. Můžu někam zajet například jednou týdně nebo jednou měsíčně.
+
+Preferuju produkty nebo služby s dopadem a je pro mě důležitá firemní kultura.
+
+Budu volný zhruba od ledna až března, na půl úvazku až celý úvazek.
+
 ---
 
-Zaujalo vás to? Můžeme spolu něco podniknout. Budu volný zhruba od ledna až března, na půl úvazku až celý úvazek. Ozvěte se, můžeme si zavolat a probrat to.
+Zaujalo vás to? Můžeme spolu něco podniknout.  Ozvěte se, můžeme si zavolat a probrat to.
 
 Tomáš Znamenáček\
-<zoul@zoul.cz>
+<zoul@zoul.cz>\
+[boskovice.social/@zoul](https://boskovice.social/@zoul)
