@@ -38,7 +38,7 @@ Učím se tady snášet pocit velké odpovědnosti a číst pokud možno neustá
 
 # Kulturní centrum Prostor (2019–)
 
-S kamarády jsme v Boskovicích založili kulturní a komunitní centrum [Prostor](https://www.prostor.wtf). Spolek jsem [nějakou dobu vedl](https://ohlasy.info/clanky/2020/10/rozhovor-znamenacek.html), pomáhal jsem *nastavit procesy* a zabydlet Panský dvůr, kde sídlíme.
+S kamarády jsme v Boskovicích založili kulturní a komunitní centrum [Prostor](https://www.prostor.wtf). Spolek jsem [nějakou dobu vedl](https://ohlasy.info/clanky/2020/10/rozhovor-znamenacek.html), pomáhal jsem *nastavit procesy* a zabydlet Panský dvůr, kde sídlíme. Od tahání beden a pájení mikrofonů přes zazdívání konzolí na světla až po kalendář akcí v Trellu.
 
 Naučil jsem se na tom hodně o týmové spolupráci, zejména o týmech složených z hodně různých lidí. A taky jsem si poopravil vrozený perfekcionizmus a uvědomil si, že i věci, které považuju za nedokonalé, můžou mít velikou hodnotu.
 
