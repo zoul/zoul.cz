@@ -58,6 +58,8 @@ Mám nějaké znalosti devops a infrastruktury – GitHub Actions, CDN, S3, Dock
 
 Umím o softwaru a systémech přemýšlet na různých vrstvách abstrakce a v různých fázích procesu – od uživatelského výzkumu přes návrh architektury a hooky v Reactu až po různé typy testování. Od konkrétních aplikací až po digitální strategii.
 
+Umím najít a udržet systém tváří v tvář entropii. Jsem systematický a procesně orientovaný člověk, ale snažím se tím neobtěžovat ostatní, pokud to není nutné.
+
 Mám rád lidi a rád se s nimi bavím, ačkoliv jsem v principu spíš introvert a můj přirozený instinkt je krčit se v rohu. Pokud někdo otevře nějaké mé oblíbené téma, často pak pod hromadou vět lituje. Snažím se to korigovat.
 
 Umím vést lidi, ačkoliv jsem z toho nesvůj. Vedení týmu vnímám hlavně jako službu a péči, ale zároveň chápu, že občas je v zájmu týmu prospěšné a nutné říkat a dělat nepopulární věci. Tedy je říkám a dělám.
